@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>스톤 크기대로 자리를 팠는데 스톤이 안 들어갈 때 | 베이스폼</title><meta name="description" content="주얼리 3D 모델링에서 스톤 자리는 실제 스톤보다 0.1mm 크게 잡습니다. 고무틀 수축까지 계산한 예시."><link rel="canonical" href="https://baseform.kr/qna/stone-seat-size.html"><meta property="og:title" content="스톤 크기대로 자리를 팠는데 스톤이 안 들어갈 때"><meta property="og:description" content="주얼리 3D 모델링에서 스톤 자리는 실제 스톤보다 0.1mm 크게 잡습니다. 고무틀 수축까지 계산한 예시."><meta property="og:image" content="https://baseform.kr/img/og.png"><link rel="icon" href="/img/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light;--bg:#ece3d6;--sheet:#f6f1ea;--fg:#151311;--muted:#655a4d;--line:#d6c9b6;--chip:#e2d6c5;
+--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;padding:0 max(16px,env(safe-area-inset-left,0px)) 48px}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto}
+.hd{display:flex;align-items:center;gap:14px;padding-block:18px;border-bottom:1px solid var(--line)}
+.hd img{width:118px;height:auto;display:block}
+.hd-lock{margin:0;padding-left:14px;border-left:1px solid var(--line);font:500 11px/1.35 var(--mono);letter-spacing:.16em}
+.hd-sp{flex:1}
+.hd nav a{font:500 12px var(--mono);letter-spacing:.08em;text-decoration:none;color:var(--muted);margin-left:14px}
+.lbl{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.hero{padding-block:30px 6px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.3;margin:14px 0 12px;text-wrap:balance;word-break:keep-all}
+h2{font-size:22px;margin:10px 0 14px;word-break:keep-all}
+.lead{color:var(--muted);margin:0 0 16px;word-break:keep-all}
+.cta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.btn{display:inline-flex;align-items:center;font:700 15px var(--sans);min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.visit{margin:12px 0 0;font-size:14px;color:var(--muted);word-break:keep-all}
+.sec{padding-block:30px 6px;border-top:1px solid var(--line);margin-top:28px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;grid-auto-rows:1fr}
+.door{text-decoration:none;color:var(--fg);background:var(--sheet);border:1.5px solid var(--fg);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:2px}
+.door b{font:500 12px var(--mono)}
+.door strong{font-size:20px}
+.door span{color:var(--muted);font-size:14px;word-break:keep-all}
+.door i{font-style:normal;font-weight:700;font-size:14px;margin-top:auto;padding-top:8px}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{margin:0 0 4px;color:var(--muted);word-break:keep-all}
+dl{display:grid;grid-template-columns:96px 1fr;gap:10px 14px;margin:0}
+dt{font:500 12px/2 var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}dd{margin:0;word-break:keep-all}
+footer{padding-top:30px;margin-top:28px;border-top:1px solid var(--line);font:500 11px/1.8 var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+@media (max-width:560px){.doors{grid-template-columns:1fr}.hd nav{display:none}.hd img{width:96px}dl{grid-template-columns:80px 1fr}}
+
+code{font:500 .92em var(--mono);background:var(--chip);border-radius:5px;padding:1px 6px}
+.post p,.post li,.post dd{word-break:keep-all;overflow-wrap:anywhere}.post h1{font-size:clamp(25px,4.6vw,34px)}
+.post h2{font-size:20px;margin:32px 0 10px}.post li{margin:0 0 9px}.post ol,.post ul{padding-left:22px;margin:0}
+.ans{background:var(--sheet);border:1.5px solid var(--fg);border-radius:14px;padding:16px 18px;margin:0 0 22px;font-size:17px;font-weight:500}
+.ans small{display:block;font:500 12px var(--mono);letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}figure{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:12px}
+figure svg{display:block;width:100%;height:auto}figure.one svg{max-width:400px;margin:auto}figcaption{font-size:14px;color:var(--muted);word-break:keep-all;margin-top:6px}
+.note,.warn{border-radius:12px;padding:13px 16px;margin:16px 0 0;font-size:15px;background:var(--chip)}.warn{background:#f3d9d2;margin:0}
+.post dl.sy{display:block}.sy dt{font:700 16px/1.5 var(--sans);letter-spacing:0;color:var(--fg);text-transform:none;margin-top:14px}.sy dd{margin:2px 0 0}
+.src{font-size:13px;color:var(--muted);margin:28px 0 0}.back{display:inline-block;margin-top:22px;font-size:14px;color:var(--muted)}
+.qs{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--fg)}.qs a{display:block;padding:16px 2px;border-bottom:1px solid var(--line);text-decoration:none}
+.qs small{font:500 12px var(--mono);color:var(--muted)}.qs b{display:block;text-wrap:balance;font-size:18px;line-height:1.45;word-break:keep-all}.qs span{display:block;font-size:14px;color:var(--muted);word-break:keep-all;margin-top:3px}
+@media (max-width:560px){.hd nav{display:block}.hd nav a:not(.q){display:none}.two{grid-template-columns:1fr}}
+</style></head><body><div class="wrap"><header class="hd"><a href="/" aria-label="베이스폼 처음으로"><img src="/img/logo.png" alt="BASEFORM 베이스폼" width="118" height="60"></a><p class="hd-lock">JEWELRY<br>DESIGN<br>ACADEMY</p><span class="hd-sp"></span><nav><a class="q" href="/qna/">작업 질문</a></nav></header><main><article class="post"><section class="hero"><p class="lbl">스톤 세팅</p><h1>스톤 크기대로 자리를 팠는데 스톤이 안 들어갈 때</h1><p class="ans"><small>먼저 답부터</small>스톤 자리는 실제 스톤 지름보다 0.1mm 크게 모델링합니다. 1mm 스톤이면 1.1mm, 3mm 스톤이면 3.1mm입니다.</p></section><div class="two"><figure><svg viewBox="0 0 260 170" role="img" aria-label="스톤보다 작아진 자리"><circle cx="130" cy="75" r="50" fill="#fff" stroke="#151311" stroke-width="2" stroke-dasharray="4 3"/><circle cx="130" cy="75" r="45" fill="none" stroke="#c8261a" stroke-width="3"/><text x="130" y="80" font-family="Noto Sans KR,sans-serif" font-size="13" text-anchor="middle">스톤 1.0</text><text x="130" y="158" font-family="Noto Sans KR,sans-serif" font-size="13" text-anchor="middle" fill="#c8261a">자리 0.96mm</text></svg><figcaption>1.0mm로 그린 자리. 4% 줄면 스톤보다 작습니다(차이는 크게 그림).</figcaption></figure><figure><svg viewBox="0 0 260 170" role="img" aria-label="스톤보다 조금 큰 자리"><circle cx="130" cy="75" r="50" fill="#fff" stroke="#151311" stroke-width="2" stroke-dasharray="4 3"/><circle cx="130" cy="75" r="55" fill="none" stroke="#151311" stroke-width="3"/><text x="130" y="80" font-family="Noto Sans KR,sans-serif" font-size="13" text-anchor="middle">스톤 1.0</text><text x="130" y="158" font-family="Noto Sans KR,sans-serif" font-size="13" text-anchor="middle" fill="#151311">자리 1.056mm</text></svg><figcaption>1.1mm로 그린 자리. 4% 줄어도 스톤이 들어갑니다.</figcaption></figure></div><h2>딱 맞게 그리면 왜 작아지나</h2>
+<p>화면에서는 1mm가 정확히 1mm지만 실물은 여러 공정을 거칩니다. 고무틀을 뜨는 경우 일반 노란 고무 기준으로 3~5%가 줄어듭니다. 4% 줄었다고 계산하면 1.0mm로 판 자리는 0.96mm, 스톤이 들어갈 수가 없습니다. 같은 조건에서 1.1mm로 그렸다면 1.056mm가 남습니다.</p>
+<h2>모델링 전에 할 일</h2>
+<ol><li>쓸 스톤을 캘리퍼스로 직접 잽니다. 가공된 스톤은 비율이 조금씩 다를 수 있습니다.</li>
+<li>잰 값에 0.1mm를 더해 자리를 만듭니다.</li>
+<li>고무틀을 뜰지 먼저 정합니다. 뜬다면 모델링을 마친 뒤 줄어드는 만큼 전체를 키워 둡니다.</li></ol>
+<h2>고무틀을 뜬다면 1.04배로 키우기</h2>
+<ol><li>모델 전체를 고르고 <code>Scale</code>을 실행합니다.</li>
+<li>기준점을 물으면 <code>0</code>을 치고 Enter. 원점이 기준이 됩니다.</li>
+<li>배율에 <code>1.04</code>를 치고 Enter. 원래 크기 1을 1.04로, 4% 키운다는 뜻입니다.</li></ol>
+<p>수축이 3~5%라 베이스폼은 가운데 값인 4%로 맞춥니다. 1.1mm로 만든 스톤 자리도 이때 같이 커집니다.</p>
+<p class="note">베이스폼이 제작하면서 쓰는 기준입니다. 출력 장비, 주물집, 세팅하는 사람에 따라 차이가 나니 처음 맡기는 곳이라면 한 번 물어보고 시작하세요.</p><p class="src">참고: <a href="https://docs.mcneel.com/rhino/8/help/en-us/commands/scale.htm" target="_blank" rel="noopener">McNeel 도움말 · Scale</a></p>
+<section class="sec"><h2 style="margin-top:0">혼자 풀기 어려우면</h2><p class="lead">베이스폼은 서울 마포에서 금속공예와 라이노 3D를 함께 가르치는 주얼리 공방입니다. 방문 상담은 예약제입니다.</p><p class="cta"><a class="btn" href="https://map.naver.com/p/entry/place/1644226610?placePath=%2Fticket" target="_blank" rel="noopener">수강 상담 예약</a><a class="btn ghost" href="https://pf.kakao.com/_CVZxmb/chat" target="_blank" rel="noopener">카카오톡 문의</a></p></section><a class="back" href="/qna/">← 작업 질문 전체 보기</a></article></main><footer>BASEFORM · WHERE IDEAS TAKE SHAPE<br>© 2018–2026 베이스폼</footer></div></body></html>

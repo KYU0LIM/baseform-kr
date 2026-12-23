@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>다 막은 것 같은데 '열린 폴리서페이스'로 나올 때 | 베이스폼</title><meta name="description" content="라이노에서 열린 곳을 찾는 ShowEdges 사용법과 Cap, Join으로 막는 방법. 3D 출력 전에 확인합니다."><link rel="canonical" href="https://baseform.kr/qna/open-polysurface.html"><meta property="og:title" content="다 막은 것 같은데 '열린 폴리서페이스'로 나올 때"><meta property="og:description" content="라이노에서 열린 곳을 찾는 ShowEdges 사용법과 Cap, Join으로 막는 방법. 3D 출력 전에 확인합니다."><meta property="og:image" content="https://baseform.kr/img/og.png"><link rel="icon" href="/img/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light;--bg:#ece3d6;--sheet:#f6f1ea;--fg:#151311;--muted:#655a4d;--line:#d6c9b6;--chip:#e2d6c5;
+--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;padding:0 max(16px,env(safe-area-inset-left,0px)) 48px}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto}
+.hd{display:flex;align-items:center;gap:14px;padding-block:18px;border-bottom:1px solid var(--line)}
+.hd img{width:118px;height:auto;display:block}
+.hd-lock{margin:0;padding-left:14px;border-left:1px solid var(--line);font:500 11px/1.35 var(--mono);letter-spacing:.16em}
+.hd-sp{flex:1}
+.hd nav a{font:500 12px var(--mono);letter-spacing:.08em;text-decoration:none;color:var(--muted);margin-left:14px}
+.lbl{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.hero{padding-block:30px 6px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.3;margin:14px 0 12px;text-wrap:balance;word-break:keep-all}
+h2{font-size:22px;margin:10px 0 14px;word-break:keep-all}
+.lead{color:var(--muted);margin:0 0 16px;word-break:keep-all}
+.cta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.btn{display:inline-flex;align-items:center;font:700 15px var(--sans);min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.visit{margin:12px 0 0;font-size:14px;color:var(--muted);word-break:keep-all}
+.sec{padding-block:30px 6px;border-top:1px solid var(--line);margin-top:28px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;grid-auto-rows:1fr}
+.door{text-decoration:none;color:var(--fg);background:var(--sheet);border:1.5px solid var(--fg);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:2px}
+.door b{font:500 12px var(--mono)}
+.door strong{font-size:20px}
+.door span{color:var(--muted);font-size:14px;word-break:keep-all}
+.door i{font-style:normal;font-weight:700;font-size:14px;margin-top:auto;padding-top:8px}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{margin:0 0 4px;color:var(--muted);word-break:keep-all}
+dl{display:grid;grid-template-columns:96px 1fr;gap:10px 14px;margin:0}
+dt{font:500 12px/2 var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}dd{margin:0;word-break:keep-all}
+footer{padding-top:30px;margin-top:28px;border-top:1px solid var(--line);font:500 11px/1.8 var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+@media (max-width:560px){.doors{grid-template-columns:1fr}.hd nav{display:none}.hd img{width:96px}dl{grid-template-columns:80px 1fr}}
+
+code{font:500 .92em var(--mono);background:var(--chip);border-radius:5px;padding:1px 6px}
+.post p,.post li,.post dd{word-break:keep-all;overflow-wrap:anywhere}.post h1{font-size:clamp(25px,4.6vw,34px)}
+.post h2{font-size:20px;margin:32px 0 10px}.post li{margin:0 0 9px}.post ol,.post ul{padding-left:22px;margin:0}
+.ans{background:var(--sheet);border:1.5px solid var(--fg);border-radius:14px;padding:16px 18px;margin:0 0 22px;font-size:17px;font-weight:500}
+.ans small{display:block;font:500 12px var(--mono);letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}figure{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:12px}
+figure svg{display:block;width:100%;height:auto}figure.one svg{max-width:400px;margin:auto}figcaption{font-size:14px;color:var(--muted);word-break:keep-all;margin-top:6px}
+.note,.warn{border-radius:12px;padding:13px 16px;margin:16px 0 0;font-size:15px;background:var(--chip)}.warn{background:#f3d9d2;margin:0}
+.post dl.sy{display:block}.sy dt{font:700 16px/1.5 var(--sans);letter-spacing:0;color:var(--fg);text-transform:none;margin-top:14px}.sy dd{margin:2px 0 0}
+.src{font-size:13px;color:var(--muted);margin:28px 0 0}.back{display:inline-block;margin-top:22px;font-size:14px;color:var(--muted)}
+.qs{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--fg)}.qs a{display:block;padding:16px 2px;border-bottom:1px solid var(--line);text-decoration:none}
+.qs small{font:500 12px var(--mono);color:var(--muted)}.qs b{display:block;text-wrap:balance;font-size:18px;line-height:1.45;word-break:keep-all}.qs span{display:block;font-size:14px;color:var(--muted);word-break:keep-all;margin-top:3px}
+@media (max-width:560px){.hd nav{display:block}.hd nav a:not(.q){display:none}.two{grid-template-columns:1fr}}
+</style></head><body><div class="wrap"><header class="hd"><a href="/" aria-label="베이스폼 처음으로"><img src="/img/logo.png" alt="BASEFORM 베이스폼" width="118" height="60"></a><p class="hd-lock">JEWELRY<br>DESIGN<br>ACADEMY</p><span class="hd-sp"></span><nav><a class="q" href="/qna/">작업 질문</a></nav></header><main><article class="post"><section class="hero"><p class="lbl">라이노</p><h1>다 막은 것 같은데 '열린 폴리서페이스'로 나올 때</h1><p class="ans"><small>먼저 답부터</small>ShowEdges를 실행하고 '떨어진 가장자리'를 고르면 열린 곳만 색으로 표시됩니다. 눈으로 찾지 않아도 됩니다.</p></section><div class="two"><figure><svg viewBox="0 0 260 170" role="img" aria-label="윗면이 빠진 상자, 열린 테두리가 빨갛게 표시됨"><polygon points="70,60 130,85 130,150 70,125" fill="#cfc7bb" stroke="#151311" stroke-width="2"/><polygon points="130,85 190,60 190,125 130,150" fill="#e4ddd2" stroke="#151311" stroke-width="2"/><polygon points="70,60 130,35 190,60 130,85" fill="#8f867a"/><polygon points="70,60 130,35 190,60 130,85" fill="none" stroke="#c8261a" stroke-width="5" stroke-linejoin="round"/></svg><figcaption>윗면이 빠진 상자. 빨간 선이 떨어진 가장자리입니다.</figcaption></figure><figure><svg viewBox="0 0 260 170" role="img" aria-label="여섯 면이 모두 막힌 상자"><polygon points="70,60 130,85 130,150 70,125" fill="#cfc7bb" stroke="#151311" stroke-width="2"/><polygon points="130,85 190,60 190,125 130,150" fill="#e4ddd2" stroke="#151311" stroke-width="2"/><polygon points="70,60 130,35 190,60 130,85" fill="#f6f1ea" stroke="#151311" stroke-width="2"/></svg><figcaption>다 막힌 상자. 떨어진 가장자리가 없습니다.</figcaption></figure></div><h2>열린 곳 찾기</h2>
+<ol><li>개체를 고르고 <code>ShowEdges</code>를 실행합니다. 메뉴는 분석 → 가장자리 도구 → 가장자리 표시.</li>
+<li>'떨어진 가장자리(Naked edges)'를 고릅니다.</li>
+<li>표시가 너무 작아 안 보이면 같은 창의 확대(Zoom) 버튼을 누릅니다. 열린 곳으로 화면이 바로 이동합니다.</li></ol>
+<h2>막는 방법</h2>
+<ul><li><b>평평한 구멍</b>은 <code>Cap</code>으로 한 번에 막습니다.</li>
+<li><b>휘어진 구멍</b>은 Cap으로 안 막힙니다. 빠진 면을 새로 만들고 <code>Join</code>으로 붙이세요.</li>
+<li><b>붙어 보이는데 Join이 안 되는 곳</b>은 틈이 허용오차보다 큰 경우입니다. 면을 더 정확하게 고쳐서 붙입니다.</li></ul>
+<p class="note"><code>JoinEdge</code>는 조심해서 씁니다. 두 가장자리를 붙은 것으로 처리할 뿐 틈을 메워 주지는 않습니다. 라이노 도움말에서도 틈부터 고치라고 안내합니다.</p>
+<h2>열려 있으면 왜 출력이 안 되나</h2>
+<p>라이노의 면은 두께가 0입니다. 한 곳이라도 열려 있으면 안과 밖이 나뉘지 않아 프린터가 채울 부피가 없습니다. 사방이 막혀야 속이 찬 덩어리로 출력됩니다.</p><p class="src">참고: <a href="https://docs.mcneel.com/rhino/8/help/en-us/commands/showedges.htm" target="_blank" rel="noopener">McNeel 도움말 · ShowEdges</a> · <a href="https://docs.mcneel.com/rhino/8/help/en-us/commands/cap.htm" target="_blank" rel="noopener">Cap</a> · <a href="https://docs.mcneel.com/rhino/8/help/en-us/commands/joinedge.htm" target="_blank" rel="noopener">JoinEdge</a></p>
+<section class="sec"><h2 style="margin-top:0">혼자 풀기 어려우면</h2><p class="lead">베이스폼은 서울 마포에서 금속공예와 라이노 3D를 함께 가르치는 주얼리 공방입니다. 방문 상담은 예약제입니다.</p><p class="cta"><a class="btn" href="https://map.naver.com/p/entry/place/1644226610?placePath=%2Fticket" target="_blank" rel="noopener">수강 상담 예약</a><a class="btn ghost" href="https://pf.kakao.com/_CVZxmb/chat" target="_blank" rel="noopener">카카오톡 문의</a></p></section><a class="back" href="/qna/">← 작업 질문 전체 보기</a></article></main><footer>BASEFORM · WHERE IDEAS TAKE SHAPE<br>© 2018–2026 베이스폼</footer></div></body></html>
