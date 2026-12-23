@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>작업 질문 | 베이스폼</title><meta name="description" content="라이노 모델링과 금속공예를 하다 막히는 문제를 하나씩 정리합니다."><link rel="canonical" href="https://baseform.kr/qna/"><meta property="og:title" content="작업 질문"><meta property="og:description" content="라이노 모델링과 금속공예를 하다 막히는 문제를 하나씩 정리합니다."><meta property="og:image" content="https://baseform.kr/img/og.png"><link rel="icon" href="/img/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light;--bg:#ece3d6;--sheet:#f6f1ea;--fg:#151311;--muted:#655a4d;--line:#d6c9b6;--chip:#e2d6c5;
+--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;padding:0 max(16px,env(safe-area-inset-left,0px)) 48px}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto}
+.hd{display:flex;align-items:center;gap:14px;padding-block:18px;border-bottom:1px solid var(--line)}
+.hd img{width:118px;height:auto;display:block}
+.hd-lock{margin:0;padding-left:14px;border-left:1px solid var(--line);font:500 11px/1.35 var(--mono);letter-spacing:.16em}
+.hd-sp{flex:1}
+.hd nav a{font:500 12px var(--mono);letter-spacing:.08em;text-decoration:none;color:var(--muted);margin-left:14px}
+.lbl{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.hero{padding-block:30px 6px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.3;margin:14px 0 12px;text-wrap:balance;word-break:keep-all}
+h2{font-size:22px;margin:10px 0 14px;word-break:keep-all}
+.lead{color:var(--muted);margin:0 0 16px;word-break:keep-all}
+.cta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.btn{display:inline-flex;align-items:center;font:700 15px var(--sans);min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.visit{margin:12px 0 0;font-size:14px;color:var(--muted);word-break:keep-all}
+.sec{padding-block:30px 6px;border-top:1px solid var(--line);margin-top:28px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;grid-auto-rows:1fr}
+.door{text-decoration:none;color:var(--fg);background:var(--sheet);border:1.5px solid var(--fg);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:2px}
+.door b{font:500 12px var(--mono)}
+.door strong{font-size:20px}
+.door span{color:var(--muted);font-size:14px;word-break:keep-all}
+.door i{font-style:normal;font-weight:700;font-size:14px;margin-top:auto;padding-top:8px}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{margin:0 0 4px;color:var(--muted);word-break:keep-all}
+dl{display:grid;grid-template-columns:96px 1fr;gap:10px 14px;margin:0}
+dt{font:500 12px/2 var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}dd{margin:0;word-break:keep-all}
+footer{padding-top:30px;margin-top:28px;border-top:1px solid var(--line);font:500 11px/1.8 var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+@media (max-width:560px){.doors{grid-template-columns:1fr}.hd nav{display:none}.hd img{width:96px}dl{grid-template-columns:80px 1fr}}
+
+code{font:500 .92em var(--mono);background:var(--chip);border-radius:5px;padding:1px 6px}
+.post p,.post li,.post dd{word-break:keep-all;overflow-wrap:anywhere}.post h1{font-size:clamp(25px,4.6vw,34px)}
+.post h2{font-size:20px;margin:32px 0 10px}.post li{margin:0 0 9px}.post ol,.post ul{padding-left:22px;margin:0}
+.ans{background:var(--sheet);border:1.5px solid var(--fg);border-radius:14px;padding:16px 18px;margin:0 0 22px;font-size:17px;font-weight:500}
+.ans small{display:block;font:500 12px var(--mono);letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}figure{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:12px}
+figure svg{display:block;width:100%;height:auto}figure.one svg{max-width:400px;margin:auto}figcaption{font-size:14px;color:var(--muted);word-break:keep-all;margin-top:6px}
+.note,.warn{border-radius:12px;padding:13px 16px;margin:16px 0 0;font-size:15px;background:var(--chip)}.warn{background:#f3d9d2;margin:0}
+.post dl.sy{display:block}.sy dt{font:700 16px/1.5 var(--sans);letter-spacing:0;color:var(--fg);text-transform:none;margin-top:14px}.sy dd{margin:2px 0 0}
+.src{font-size:13px;color:var(--muted);margin:28px 0 0}.back{display:inline-block;margin-top:22px;font-size:14px;color:var(--muted)}
+.qs{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--fg)}.qs a{display:block;padding:16px 2px;border-bottom:1px solid var(--line);text-decoration:none}
+.qs small{font:500 12px var(--mono);color:var(--muted)}.qs b{display:block;text-wrap:balance;font-size:18px;line-height:1.45;word-break:keep-all}.qs span{display:block;font-size:14px;color:var(--muted);word-break:keep-all;margin-top:3px}
+@media (max-width:560px){.hd nav{display:block}.hd nav a:not(.q){display:none}.two{grid-template-columns:1fr}}
+</style></head><body><div class="wrap"><header class="hd"><a href="/" aria-label="베이스폼 처음으로"><img src="/img/logo.png" alt="BASEFORM 베이스폼" width="118" height="60"></a><p class="hd-lock">JEWELRY<br>DESIGN<br>ACADEMY</p><span class="hd-sp"></span><nav><a class="q" href="/qna/">작업 질문</a></nav></header><main><section class="hero"><p class="lbl">Q&amp;A</p><h1>작업 질문</h1><p class="lead">라이노 모델링과 금속공예를 하다 막히는 문제를 하나씩 정리합니다.</p></section><ul class="qs"><li><a href="/qna/boolean-difference.html"><small>라이노</small><b>반지에서 스톤 자리를 빼는데 불리언이 안 될 때</b><span>빼는 물체를 반지 면에 딱 맞춰 놓았는지부터 봅니다.</span></a></li><li><a href="/qna/open-polysurface.html"><small>라이노</small><b>다 막은 것 같은데 '열린 폴리서페이스'로 나올 때</b><span>ShowEdges를 실행하고 '떨어진 가장자리'를 고르면 열린 곳만 색으로 표시됩니다.</span></a></li><li><a href="/qna/stone-seat-size.html"><small>스톤 세팅</small><b>스톤 크기대로 자리를 팠는데 스톤이 안 들어갈 때</b><span>스톤 자리는 실제 스톤 지름보다 0.1mm 크게 모델링합니다.</span></a></li><li><a href="/qna/mac-rhino-f-keys.html"><small>라이노 · 맥</small><b>맥에서 라이노 F키 단축키가 안 먹을 때</b><span>fn(지구본) 키를 누른 채 F키를 눌러 보세요.</span></a></li><li><a href="/qna/silver-patina.html"><small>금속공예</small><b>유화가리에 담가도 은이 안 검어지거나 얼룩질 때</b><span>얼룩이면 기름, 전혀 안 변하면 도금이나 코팅, 연하게만 되면 식었거나 오래된 용액을 먼저 의심합니다.</span></a></li></ul></main><footer>BASEFORM · WHERE IDEAS TAKE SHAPE<br>© 2018–2026 베이스폼</footer></div></body></html>
