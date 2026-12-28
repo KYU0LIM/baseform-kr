@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://baseform.kr/sitemap.xml
+Disallow: /q/
